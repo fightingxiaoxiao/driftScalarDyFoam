@@ -16,7 +16,7 @@ FoamFile
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
 
-ca              7e-4;
+ca              5e-4;
 rhoSnow         150;
 rhoAir          1;
 Uthreshold      0.2;
