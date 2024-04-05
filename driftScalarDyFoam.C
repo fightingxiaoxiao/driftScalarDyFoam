@@ -205,8 +205,8 @@ int main(int argc, char *argv[])
                     const scalar zArea = Sfp[i] & zNormal;
                     if (UShear[i] > Uthreshold) // 侵蚀
                     {
-                        //Mp[i] = -ca * rhoSnow * UShear[i] * (1.-sqr(Uthreshold)/sqr(UShear[i])) *zArea;
-                        Mp[i] = -ca * (sqr(UShear[i]) - sqr(Uthreshold)) * zArea;
+                        Mp[i] = -ca * rhoSnow * UShear[i] * (1.-sqr(Uthreshold)/sqr(UShear[i])) *zArea;
+                        //Mp[i] = -ca * (sqr(UShear[i]) - sqr(Uthreshold)) * zArea;
                     }
                     else // 沉积
                     {
