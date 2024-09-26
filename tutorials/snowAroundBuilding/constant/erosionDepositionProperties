@@ -23,4 +23,5 @@ Uthreshold      0.15;
 
 UResidual       (1e-5 2e-4 2e-4);
 pResidual       5e-4;
+TResidual       1e-5;
 nSubCycles      800;

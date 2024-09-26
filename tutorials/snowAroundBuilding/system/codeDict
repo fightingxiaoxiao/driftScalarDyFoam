@@ -100,14 +100,13 @@ erosionDeposition
 {
     code
     #{
-        
         label patchIndex = patch().index();
         const volScalarField& deltaH = this->db().objectRegistry::lookupObject<volScalarField>("deltaH");
 
         primitivePatchInterpolation facePointInterp(deltaH.mesh().boundaryMesh()[patchIndex]);   //初始化插值类
 
         const scalarField& deltaHp = deltaH.boundaryField()[patchIndex];
-        auto deltaHpp = facePointInterp.faceToPointInterpolate(deltaHp);                      //面心向节点插值
+        tmp<scalarField> deltaHpp = facePointInterp.faceToPointInterpolate(deltaHp);                      //面心向节点插值
         Info << "Successfully interpolate "<< deltaHpp().size() << " points." << endl;
         Info << "Local points number = " << patch().localPoints().size() << endl;
         pointField pVec(deltaHpp().size());
