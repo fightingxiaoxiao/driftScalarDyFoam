@@ -1,3 +1,5 @@
+
+
 # driftScalarDyFoam: 基于OpenFOAM的风致雪漂求解器
 
 ## [简体中文](./README.md) | [English](./README_EN.md)
@@ -58,6 +60,10 @@ pResidual       5e-4;               // 子循环中的压力残差阈值
 TResidual       5e-6;               // 子循环中的浓度残差阈值
 nSubCycles      1000;               // 每个计算阶段内的最大子循环数
 ```
+
+### transportProperties
+
+该字典同样放置在constant文件夹下，需要声明`wf`（雪相下落速度）和`S_ct`（用于湍流扩散项的标量输运数）。
 
 ### 雪漂浓度边界
 
